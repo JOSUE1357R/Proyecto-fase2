@@ -1,0 +1,209 @@
+body {
+    background: cadetblue;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor {
+    max-width: 1300px;
+    width: 100%;
+    padding: 20px;
+}
+
+.caja {
+    background-color: rgb(255, 255, 255); /* Blanco */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: none;
+    overflow: hidden;
+}
+
+
+.titulo {
+    font-size: 19.2px;
+    font-weight: 600;
+    color: rgb(51, 51, 51);
+}
+
+.valor {
+    font-size: 44.8px;
+    font-weight: 700;
+    color: rgb(51, 51, 51);
+    line-height: 1;
+}
+.moneda {
+    font-size: 28.8px;
+    font-weight: 600;
+    vertical-align: super;
+    margin-right: 5px;
+}
+.cambio {
+    font-size: 16px;
+    font-weight: 500;
+}
+.boton {
+    background-color: rgb(240, 242, 245);
+    color: rgb(102, 102, 102);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    border: none;
+    transition: all 0.2s ease-in-out;
+}
+.boton:hover {
+    background-color: rgb(224, 226, 229);
+    color: rgb(51, 51, 51);
+}
+
+.lista {
+    border-bottom: 1px solid rgb(238, 238, 238);
+}
+.borde-cero {
+    border-bottom: none !important;
+}
+
+
+.icono {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: rgb(106, 90, 205);
+}
+
+.resumen .icono {
+    color: rgba(255, 255, 255, 0.8);
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    font-size: 28.8px;
+}
+
+.nombre {
+    font-weight: 600;
+    color: rgb(51, 51, 51);
+}
+.detalle {
+    font-size: 13.6px;
+    color: rgb(108, 117, 125);
+}
+.dropdown-toggle::after {
+    display: none;
+}
+.archivo {
+    font-weight: 500;
+    color: rgb(51, 51, 51);
+}
+.meta {
+    font-size: 13.6px;
+    color: rgb(108, 117, 125);
+}
+
+/* Etiquetas (Riesgo/Cambio) */
+.etiqueta {
+    background-color: rgb(240, 242, 245);
+    color: rgb(108, 117, 125);
+    padding: 5px 12px;
+    border-radius: 7px;
+    font-size: 12.8px;
+    font-weight: 500;
+}
+.riesgo {
+    background-color: rgb(253, 245, 230);
+    color: rgb(230, 167, 0);
+}
+.cambio {
+    background-color: rgb(230, 230, 250);
+    color: rgb(106, 90, 205);
+}
+
+.grafico {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    position: relative;
+    background: conic-gradient(rgb(255, 165, 0) 0% 50%, rgb(106, 90, 205) 50% 100%); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+.grafico::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90px;
+    height: 90px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+}
+.contenido {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+.contenido .monto {
+    font-size: 24px;
+    font-weight: 700;
+    color: rgb(51, 51, 51);
+}
+.etiqueta {
+    font-size: 12.8px;
+    color: rgb(108, 117, 125);
+}
+.leyenda {
+    display: flex;
+    align-items: center;
+    font-size: 14.4px;
+    color: rgb(108, 117, 125);
+}
+.punto-naranja, .punto-purpura {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+.punto-naranja { background-color: rgb(255, 165, 0); }
+.punto-purpura { background-color: rgb(106, 90, 205); }
+
+/* Resumen General (Overview) Box */
+.resumen {
+    background: linear-gradient(to right bottom, rgb(0, 77, 156), rgb(0, 51, 102));
+    color: rgb(255, 255, 255);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.titulo-resumen {
+    font-size: 19.2px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.rotulo {
+    font-size: 13.6px;
+    color: rgba(255, 255, 255, 0.7);
+}
+.valor-resumen {
+    font-size: 28.8px;
+    font-weight: 700;
+    line-height: 1;
+}
+.boton-resumen {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: rgb(255, 255, 255);
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    border: none;
+    transition: all 0.2s ease-in-out;
+}
+.boton-resumen:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: rgb(255, 255, 255);
+}
